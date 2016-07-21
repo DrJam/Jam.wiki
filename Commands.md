@@ -2,16 +2,21 @@
 
 **All commands are prefixed with `.`**
 
-Command|Parameters|Description
----|---|---
-<a href="#basic_ping">.ping</a>||replies to the user with "Pong!"
-servers||lists all the servers that Jam is connected to
-channels||lists all the channels that Jam is watching
-myid||responds with the discord unique id of the user
-idle||sets the bots status to idle
-online||sets the bots status to online
-playing|\<message\>|sets the playing status of the bot to a string
-permissions|me<br />set \<command\> \<target\> \<value\>|define permissions for a given command<br />see below for more detailed information
+Command|Description
+---|---
+<a href="#">.</a>|
+<a href="#basic_ping">.ping</a>|replies to the user with "Pong!"
+<a href="#basic_servers">.servers</a>|lists the servers the bot is connected to
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
+<a href="#">.</a>|
 
 #<span name="basic">Basic</span>
 ###<span name="basic_ping">.ping</span>
