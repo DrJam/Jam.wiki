@@ -1,4 +1,5 @@
 #Jam
+
 * [[Home]]
 * [[Commands]]
   * [[Basic|Commands#basic]]
