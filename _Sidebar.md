@@ -1,2 +1,3 @@
-*[[Home|Home]]
-*[[Commands|Commands]]
+[[Home|Home]]
+
+[[Commands|Commands]]
